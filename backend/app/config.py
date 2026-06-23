@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     CORRECT_ANSWER_REWARD_USD: float = 13.0
     MAX_ATTEMPTS: int = 3
 
-    CORS_ORIGINS: str = "http://localhost:5173"
+    CORS_ORIGINS: str = "http://localhost:5173,https://chat-earn-254.vercel.app"
 
     class Config:
         env_file = ".env"
